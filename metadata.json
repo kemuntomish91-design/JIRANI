@@ -1,0 +1,6 @@
+{
+  "name": "Jirani",
+  "description": "Hyperlocal Kenyan neighborhood platform for Google Maps location discovery, Soko groceries, live delivery tracking, M-PESA payments, and local community services.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
